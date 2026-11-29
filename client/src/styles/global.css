@@ -1,0 +1,182 @@
+
+/* =====================================
+   1. GOOGLE FONTS
+===================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* =====================================
+   2. TAILWIND CSS V4
+===================================== */
+
+@import "tailwindcss";
+
+/* =====================================
+   3. THEME VARIABLES
+===================================== */
+
+@theme {
+  /* Fonts */
+  --font-sans: "Inter", sans-serif;
+  --font-heading: "Inter", sans-serif;
+
+  /* Brand colors */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-secondary: #0f172a;
+  --color-accent: #06b6d4;
+
+  /* Background */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  /* Text */
+  --color-foreground: #0f172a;
+  --color-muted: #64748b;
+
+  /* Status */
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+
+  /* Border */
+  --color-border: #e2e8f0;
+
+  /* Radius */
+  --radius-card: 12px;
+}
+
+/* =====================================
+   4. CSS ROOT VARIABLES
+===================================== */
+
+:root {
+  font-family: "Inter", sans-serif;
+
+  color: #0f172a;
+  background: #f8fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --sidebar-width: 260px;
+  --header-height: 72px;
+}
+
+/* =====================================
+   5. GLOBAL RESET
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* =====================================
+   6. TYPOGRAPHY
+===================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0f172a;
+}
+
+p {
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* =====================================
+   7. SELECTION
+===================================== */
+
+::selection {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* =====================================
+   8. SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* =====================================
+   9. GLOBAL UTILITIES
+===================================== */
+
+.container-custom {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.page-heading {
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+/* =====================================
+   10. RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .container-custom {
+    padding-inline: 16px;
+  }
+
+  .page-heading {
+    font-size: 1.5rem;
+  }
+}
